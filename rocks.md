@@ -2,6 +2,8 @@ Edit this page to add your rocks.
 
 If you want to list your rock under more than one category that is OK if there is a good reason. e.g. If you have a rock that generates a Rails project with an Angular JS frontend, that is OK. 
 
+Categories
+----------
 * [AngularJS](#angular)
 * [Go](#go)
 * [Node.js](#node)
