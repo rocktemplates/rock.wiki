@@ -20,3 +20,4 @@ If you want to list your rock under more than one category that is OK if there i
 ---------------------
 
 * [rocktemplates/node-lib](https://github.com/rocktemplates/node-lib) – Basic skeleton for a package library.
+* [cloud8421/fat-client-boilerplate](https://github.com/cloud8421/fat-client-boilerplate) - A fat client boilerplate with support for require.js, backbone/marionette, jasmine unit testing, zombie integration testing and sass for css.
