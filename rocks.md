@@ -1,0 +1,22 @@
+Edit this page to add your rocks. 
+
+If you want to list your rock under more than one category that is OK if there is a good reason. e.g. If you have a rock that generates a Rails project with an Angular JS frontend, that is OK. 
+
+* [AngularJS](#angular)
+* [Go](#go)
+* [Node.js](#node)
+
+
+<a name="wiki-angular"></a>
+[AngularJS](#angular)
+---------------------
+
+<a name="wiki-go"></a>
+[Go](#go)
+---------------------
+
+<a name="wiki-node"></a>
+[Node.js](#node)
+---------------------
+
+* [rocktemplates/node-lib](https://github.com/rocktemplates/node-lib) – Basic skeleton for a package library.
