@@ -6,6 +6,7 @@ Categories
 ----------
 * [AngularJS](#angular)
 * [Go](#go)
+* [JavaScript](#javascript)
 * [Node.js](#node)
 
 
@@ -16,6 +17,12 @@ Categories
 <a name="wiki-go"></a>
 [Go](#go)
 ---------------------
+
+<a name="wiki-javascript"></a>
+[JavaScript](#javascript)
+-------------------------
+* [rocktemplates/clientjs](https://github.com/rocktemplates/clientjs) - Client side JavaScript using Browserify, Component, or Bower
+
 
 <a name="wiki-node"></a>
 [Node.js](#node)
